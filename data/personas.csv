@@ -1,0 +1,18 @@
+tipo,rut,nombre,apellido,telefono,correo,calle,numero,comuna,region,dato1,dato2
+CLIENTE,18.765.432-7,Mateo,Fischer,+56 9 3333 4444,mateo.fischer@correo.cl,Calle Errázuriz,455,Puerto Varas,Los Lagos,Alemana,Paseo lacustre
+CLIENTE,19.234.561-8,Sofía,Almonacid,+56 9 4444 5555,sofia.almonacid@correo.cl,Av. Gramado,210,Puerto Varas,Los Lagos,Chilena,Ruta gastronómica
+CLIENTE,20.123.456-5,Lucas,Pereira,+56 9 6666 7777,lucas.pereira@correo.cl,Av. Costanera,88,Frutillar,Los Lagos,Brasileña,Excursión cultural
+GUIA,15.222.333-1,Valentina,Navarro,+56 9 5555 6666,valentina.navarro@correo.cl,Pasaje Los Alerces,78,Frutillar,Los Lagos,Español / Inglés,6
+GUIA,12.345.678-5,Camila,Soto,+56 9 1111 2222,camila.soto@correo.cl,Av. Ejército,120,Llanquihue,Los Lagos,Español / Inglés,8
+GUIA,16.789.012-1,Matías,Oyarzún,+56 9 2222 3333,matias.oyarzun@correo.cl,Calle Del Salvador,305,Puerto Varas,Los Lagos,Español / Alemán,9
+OPERADOR,18.234.987-9,Lagos y Volcanes,SpA,+56 65 223 4567,contacto@lagosyvolcanes.cl,Av. Costanera,1500,Puerto Varas,Los Lagos,Paseo lacustre,Lago Llanquihue
+OPERADOR,13.567.890-2,Cabalgatas del Sur,Ltda,+56 65 234 5678,reservas@cabalgatasdelsur.cl,Camino a Ensenada,12,Puerto Varas,Los Lagos,Excursión a caballo,Volcán Osorno
+OPERADOR,14.987.654-5,Ruta Gastronómica,Frutillar,+56 65 245 6789,info@rutagastro.cl,Av. Philippi,640,Frutillar,Los Lagos,Ruta gastronómica,Ribera del lago
+PROVEEDOR,19.876.543-0,Transportes,Los Alerces,+56 65 267 8901,ventas@losalerces.cl,Av. Diego Portales,950,Puerto Montt,Los Lagos,Transporte,85000
+PROVEEDOR,10.456.789-4,Panadería,Kuchen Austral,+56 65 278 9012,pedidos@kuchenaustral.cl,Calle San Martín,233,Frutillar,Los Lagos,Alimentación,32000
+PROVEEDOR,16.345.678-8,Catering,Sabores del Sur,+56 65 290 1234,eventos@saboresdelsur.cl,Av. Angelmó,1800,Puerto Montt,Los Lagos,Alimentación,56000
+# Registros con errores a propósito: el sistema los rechaza y muestra el motivo.
+GUIA,12.345.678-5,Camila,Soto Duplicada,+56 9 1111 2222,camila2@correo.cl,Av. Ejército,120,Llanquihue,Los Lagos,Español,1
+CLIENTE,11.111.111-2,Pedro,Dígito Incorrecto,+56 9 7777 8888,pedro@correo.cl,Calle Sur,10,Llanquihue,Los Lagos,Chilena,Paseo
+OPERADOR,17.456.321-7,Operador,Correo Malo,+56 65 200 0000,correo-sin-arroba,Calle Norte,5,Llanquihue,Los Lagos,Paseo,Lago
+PROVEEDOR,11.222.333-9,Proveedor,Tarifa Texto,+56 65 211 1111,prov@correo.cl,Calle Este,7,Puerto Montt,Los Lagos,Transporte,abc
